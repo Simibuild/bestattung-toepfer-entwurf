@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bestatter in Ruhla | Bestattung Töpfer, jederzeit für Sie da</title>
+<meta name="description" content="Bestattung Töpfer in Ruhla: würdevolle Abholung, individuelle Gedenkfeier, Trauerrede, Bestattungsvorsorge und Grabpflege. Rufen Sie uns jederzeit an: 036929 797380.">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Source+Sans+3:wght@400;500;600&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { gruen:'#076951', gruen2:'#16876b', moos:'#365951', tanne:'#192c27', mint:'#E7F4F1', sand:'#ede8e5', nebel:'#f8fafa' },
+  fontFamily: { serif:['Marcellus','Georgia','serif'], sans:['"Source Sans 3"','system-ui','sans-serif'], kursiv:['"Cormorant Garamond"','Georgia','serif'] }
+}}}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FuneralHome",
+  "name":"Bestattung Töpfer",
+  "image":"img/marcus-toepfer.jpg",
+  "logo":"img/logo-baum-dunkel.png",
+  "telephone":"+49 36929 797380",
+  "email":"info@aek-toepfer.de",
+  "url":"https://www.bestattung-toepfer.de/",
+  "address":{"@type":"PostalAddress","streetAddress":"Untere Lindenstraße 18","postalCode":"99842","addressLocality":"Ruhla","addressCountry":"DE"},
+  "founder":{"@type":"Person","name":"Marcus Töpfer","jobTitle":"Inhaber, Bestattungsfachkraft, Trauerredner"},
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"3"},
+  "makesOffer":[
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Abholung und Begleitung"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Gedenkfeier und Trauerrede"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Bestattungsvorsorge"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Grabpflege"}}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"Was muss ich im Trauerfall als Erstes tun?","acceptedAnswer":{"@type":"Answer","text":"Rufen Sie uns an, jederzeit unter 036929 797380. Wir übernehmen die würdevolle Abholung, beraten Sie zu allen nächsten Schritten und nehmen Ihnen Behördengänge und Benachrichtigungen ab."}},
+    {"@type":"Question","name":"Welche Bestattungsarten bieten Sie an?","acceptedAnswer":{"@type":"Answer","text":"Neben Erd-, Feuer- und Seebestattungen arrangieren wir auch alternative Bestattungsarten und eine ganz individuelle Abschiednahme."}},
+    {"@type":"Question","name":"Was kostet eine Bestattung?","acceptedAnswer":{"@type":"Answer","text":"Das hängt von Ihren Wünschen ab. Wir bieten Bestattungsartikel in allen Preisklassen und bemühen uns auch um Sonderlösungen. In einem persönlichen Gespräch besprechen wir offen, was möglich ist."}},
+    {"@type":"Question","name":"Kann ich meine eigene Bestattung vorab regeln?","acceptedAnswer":{"@type":"Answer","text":"Ja. Wir beraten Sie gern zur Bestattungsvorsorge, damit Sie den Abschied in die eigenen Hände nehmen können."}},
+    {"@type":"Question","name":"Übernehmen Sie auch die Grabpflege?","acceptedAnswer":{"@type":"Answer","text":"Ja, auch als Kurzzeitpflege, etwa während Sie im Urlaub oder anderweitig verhindert sind. Sprechen Sie uns an, wir finden eine Lösung."}}
+  ]
+}
+</script>
+<style>
+  html{scroll-behavior:smooth}
+  body{font-family:'Source Sans 3',system-ui,sans-serif;color:#192c27;background:#f8fafa;-webkit-font-smoothing:antialiased}
+  /* Scroll-Szene: Kerze entzündet sich */
+  #kerze{position:relative;height:280vh;background:#06111d}
+  #kerze .buehne{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+  #kerze canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+  .hinweis{position:absolute;left:50%;bottom:1.6rem;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:.5rem;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.6);transition:opacity .4s}
+  .hinweis i{display:block;width:1px;height:42px;background:linear-gradient(rgba(255,255,255,.6),transparent);animation:tropfen 2.2s ease-in-out infinite}
+  @keyframes tropfen{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+  /* Reveals */
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+  .reveal.da{opacity:1;transform:none}
+  .reveal[data-d="1"]{transition-delay:.12s}.reveal[data-d="2"]{transition-delay:.24s}.reveal[data-d="3"]{transition-delay:.36s}
+  @media (prefers-reduced-motion:reduce){
+    #kerze{height:auto}#kerze .buehne{position:relative}
+    .reveal{opacity:1;transform:none;transition:none}
+    .hinweis i{animation:none}
+  }
+  details summary::-webkit-details-marker{display:none}
+  details[open] .plus{transform:rotate(45deg)}
+  .platzhalter{background:repeating-linear-gradient(135deg,#ede8e5 0 14px,#e6e0dc 14px 28px)}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header id="kopf" class="fixed top-0 inset-x-0 z-50 transition-all duration-500 bg-nebel/70 backdrop-blur-md">
+  <div class="max-w-6xl mx-auto px-4 md:px-5 h-16 md:h-20 flex items-center justify-between gap-2 md:gap-4">
+    <a href="#" class="flex items-center gap-2 md:gap-3 min-w-0" aria-label="Bestattung Töpfer, zur Startseite">
+      <img src="img/logo-baum-dunkel.png" alt="Logo Bestattung Töpfer: Baum auf offenem Buch" class="h-9 w-9 md:h-12 md:w-12 shrink-0">
+      <span class="font-serif text-[13px] sm:text-lg md:text-xl tracking-[.08em] sm:tracking-[.12em] text-tanne whitespace-nowrap">BESTATTUNG TÖPFER</span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-8 text-[15px] text-tanne/80">
+      <a href="#leistungen" class="hover:text-gruen">Leistungen</a>
+      <a href="#ueber-uns" class="hover:text-gruen">Über uns</a>
+      <a href="#gedenkportal" class="hover:text-gruen">Gedenkportal</a>
+      <a href="#kontakt" class="hover:text-gruen">Kontakt</a>
+    </nav>
+    <div class="flex items-center gap-1 shrink-0">
+      <a href="tel:+4936929797380" class="inline-flex items-center gap-2 bg-gruen hover:bg-tanne text-white rounded-full px-3.5 md:px-5 py-2.5 text-sm md:text-[15px] font-medium transition-colors">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.3a1 1 0 01.95.68l1.5 4.49a1 1 0 01-.5 1.21l-2.26 1.13a11 11 0 005.52 5.52l1.13-2.26a1 1 0 011.21-.5l4.49 1.5a1 1 0 01.68.95V19a2 2 0 01-2 2h-1C9.72 21 3 14.28 3 6V5z"/></svg>
+        <span class="hidden sm:inline">036929 797380</span><span class="sm:hidden">Anrufen</span>
+      </a>
+      <button id="menueKnopf" class="lg:hidden p-1.5 text-tanne" aria-label="Menü öffnen" aria-expanded="false">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="menue" class="lg:hidden hidden bg-nebel/95 backdrop-blur border-t border-tanne/10">
+    <nav class="px-5 py-4 flex flex-col gap-1 text-lg font-serif text-tanne">
+      <a href="#leistungen" class="py-2">Leistungen</a>
+      <a href="#ueber-uns" class="py-2">Über uns</a>
+      <a href="#gedenkportal" class="py-2">Gedenkportal</a>
+      <a href="#kontakt" class="py-2">Kontakt</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- 1 Hero + Scroll-Szene: Kerze entzündet sich beim Scrollen -->
+<section id="kerze" data-frames="img/kerze/" data-count="121" aria-label="Einleitung">
+  <div class="buehne">
+    <canvas id="kerze-canvas" aria-hidden="true"></canvas>
+    <div class="absolute inset-0 hidden md:block bg-gradient-to-r from-[#06111d]/90 via-[#06111d]/40 to-transparent pointer-events-none"></div>
+    <div class="absolute inset-x-0 top-0 md:inset-y-0 md:right-auto flex md:items-center max-w-2xl px-6 pt-24 md:pt-16 sm:px-12 lg:px-20">
+      <div>
+        <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl leading-[1.08] text-white">Ihr Bestatter in Ruhla</h1>
+        <p class="font-kursiv text-xl sm:text-2xl md:text-3xl text-[#e9d9b8] mt-4">In Würde Abschied nehmen. In Erinnerung verbunden bleiben.</p>
+        <p class="mt-5 text-lg text-white/80 max-w-xl">Im Trauerfall sind wir für Sie da. Persönlich, ruhig und an Ihrer Seite, von der Abholung bis zur Gedenkfeier.</p>
+        <div class="mt-8 flex flex-col sm:flex-row gap-3">
+          <a href="tel:+4936929797380" class="text-center bg-gruen hover:bg-gruen2 text-white rounded-full px-7 py-3.5 text-lg font-medium transition-colors">Jetzt anrufen: 036929 797380</a>
+          <a href="#kontakt" class="text-center border border-white/40 hover:border-white text-white rounded-full px-7 py-3.5 text-lg transition-colors">Nachricht schreiben</a>
+        </div>
+        <p id="kerze-txt" class="mt-10 font-serif text-2xl md:text-3xl leading-snug text-white/90 max-w-lg opacity-0 hidden md:block">Weil jedes Leben eine Geschichte ist, ist es unser Anliegen, diese noch einmal zu erzählen.</p>
+      </div>
+    </div>
+    <div class="hinweis" id="hinweis"><span>Scrollen</span><i></i></div>
+  </div>
+</section>
+
+<!-- 2 Trust-Leiste -->
+<section class="bg-tanne text-white">
+  <div class="max-w-6xl mx-auto px-5 py-8 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+    <div class="reveal"><div class="font-serif text-2xl text-[#f0c36a]">★★★★★</div><div class="text-white/80 mt-1">5,0 bei Google</div></div>
+    <div class="reveal" data-d="1"><div class="font-serif text-2xl">Jederzeit</div><div class="text-white/80 mt-1">telefonisch erreichbar</div></div>
+    <div class="reveal" data-d="2"><div class="font-serif text-2xl">Trauerrede</div><div class="text-white/80 mt-1">vom Inhaber selbst</div></div>
+    <div class="reveal" data-d="3"><div class="font-serif text-2xl">Alle Preisklassen</div><div class="text-white/80 mt-1">auch Sonderlösungen</div></div>
+  </div>
+</section>
+
+<!-- 3 Leistungen -->
+<section id="leistungen" class="py-20 md:py-28">
+  <div class="max-w-6xl mx-auto px-5">
+    <div class="max-w-2xl reveal">
+      <h2 class="font-serif text-4xl md:text-5xl">Was wir für Sie tun dürfen</h2>
+      <p class="mt-4 text-lg text-tanne/75">Wir nehmen Ihnen ab, was in diesen Tagen zu viel ist, und gestalten mit Ihnen einen Abschied, der zu dem Menschen passt.</p>
+    </div>
+
+    <!-- Abholung -->
+    <div class="mt-16 grid md:grid-cols-2 gap-10 md:gap-16 items-center">
+      <div class="reveal platzhalter rounded-2xl aspect-[4/3] flex flex-col items-center justify-center text-center p-8 text-moos">
+        <img src="img/logo-baum-dunkel.png" alt="" class="w-24 opacity-25">
+        <p class="mt-3 text-sm uppercase tracking-widest">Platzhalter</p>
+        <p class="mt-1">Foto folgt, z. B. Trauerhalle Ruhla</p>
+      </div>
+      <div class="reveal" data-d="1">
+        <h3 class="font-serif text-3xl">Abholung und Begleitung</h3>
+        <p class="mt-3 text-lg text-tanne/75">Wir begleiten Ihre Liebsten auf der letzten Reise.</p>
+        <ul class="mt-6 space-y-3 text-[17px]">
+          <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-gruen shrink-0"></span>Würdevolle Abholung und hygienische Versorgung</li>
+          <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-gruen shrink-0"></span>Individuelle Beratung zu allen Modalitäten im Trauerfall</li>
+          <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-gruen shrink-0"></span>Erd-, Feuer- und Seebestattungen sowie alternative Bestattungsarten</li>
+          <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-gruen shrink-0"></span>Wir nehmen Ihnen Behördengänge und Benachrichtigungen ab</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Gedenkfeier -->
+    <div class="mt-20 md:mt-28 grid md:grid-cols-2 gap-10 md:gap-16 items-center">
+      <div class="reveal md:order-2 platzhalter rounded-2xl aspect-[4/3] flex flex-col items-center justify-center text-center p-8 text-moos">
+        <img src="img/logo-baum-dunkel.png" alt="" class="w-24 opacity-25">
+        <p class="mt-3 text-sm uppercase tracking-widest">Platzhalter</p>
+        <p class="mt-1">Foto folgt, z. B. Dekoration einer Gedenkfeier</p>
+      </div>
+      <div class="reveal md:order-1" data-d="1">
+        <h3 class="font-serif text-3xl">Gedenkfeier und Trauerrede</h3>
+        <p class="mt-3 text-lg text-tanne/75">Gemeinsam mit Ihnen planen wir eine individuelle Gedenkfeier, wie sie jeder Mensch verdient.</p>
+        <ul class="mt-6 space-y-3 text-[17px]">
+          <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-gruen shrink-0"></span>Wir besprechen gemeinsam Ihre Wünsche und legen alle Termine fest</li>
+          <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-gruen shrink-0"></span>Große Auswahl an Bestattungsartikeln in allen Preisklassen, auch Sonderlösungen</li>
+          <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-gruen shrink-0"></span>Kontakt zu Redner oder Pfarrer, Trauerrede auch vom Inhaber selbst</li>
+          <li class="flex gap-3"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-gruen shrink-0"></span>Würdevolle Dekoration und musikalische Umrahmung</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Vorsorge + Grabpflege -->
+    <div class="mt-20 md:mt-28 grid md:grid-cols-2 gap-10 md:gap-16 items-center">
+      <div class="reveal">
+        <img src="img/mandy-hendriks.jpg" alt="Mandy Hendriks, Bestattungsberaterin und Grabpflege bei Bestattung Töpfer, auf dem Friedhof in Ruhla" class="rounded-2xl w-full aspect-[4/3] object-cover object-[50%_30%]" loading="lazy">
+      </div>
+      <div class="reveal" data-d="1">
+        <h3 class="font-serif text-3xl">Vorsorge und Grabpflege</h3>
+        <p class="mt-3 text-lg text-tanne/75">Den Abschied in die eigenen Hände nehmen: Gern beraten wir Sie zur Bestattungsvorsorge.</p>
+        <p class="mt-5 text-[17px]">Sie fühlen sich körperlich nicht in der Lage, sich um das Grab Ihres Verstorbenen zu kümmern? Sie benötigen eine Kurzzeitpflege, während Sie im Urlaub oder anderweitig verhindert sind?</p>
+        <p class="mt-3 text-[17px] font-medium text-gruen">Sprechen Sie uns gern an, wir finden eine Lösung.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 Warum wir -->
+<section class="bg-sand py-20 md:py-24">
+  <div class="max-w-6xl mx-auto px-5">
+    <h2 class="font-serif text-4xl md:text-5xl reveal">Warum Familien uns vertrauen</h2>
+    <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="reveal bg-nebel rounded-2xl p-7">
+        <div class="font-serif text-gruen text-3xl">01</div>
+        <h3 class="font-serif text-xl mt-4">Persönlich vom Inhaber</h3>
+        <p class="mt-2 text-tanne/75">Marcus Töpfer ist Bestattungsfachkraft und begleitet Sie selbst, vom ersten Anruf an.</p>
+      </div>
+      <div class="reveal bg-nebel rounded-2xl p-7" data-d="1">
+        <div class="font-serif text-gruen text-3xl">02</div>
+        <h3 class="font-serif text-xl mt-4">Trauerrede aus einer Hand</h3>
+        <p class="mt-2 text-tanne/75">Kein trockener Lebenslauf, sondern ein ehrender Rückblick auf das Leben.</p>
+      </div>
+      <div class="reveal bg-nebel rounded-2xl p-7" data-d="2">
+        <div class="font-serif text-gruen text-3xl">03</div>
+        <h3 class="font-serif text-xl mt-4">Ehrlich bei den Kosten</h3>
+        <p class="mt-2 text-tanne/75">Bestattungsartikel in allen Preisklassen. Wir beraten offen und suchen auch Sonderlösungen.</p>
+      </div>
+      <div class="reveal bg-nebel rounded-2xl p-7" data-d="3">
+        <div class="font-serif text-gruen text-3xl">04</div>
+        <h3 class="font-serif text-xl mt-4">Wir nehmen Ihnen Wege ab</h3>
+        <p class="mt-2 text-tanne/75">Behördengänge, Benachrichtigungen und Termine übernehmen wir für Sie.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 Gedenkportal -->
+<section id="gedenkportal" class="py-20 md:py-28">
+  <div class="max-w-6xl mx-auto px-5 grid md:grid-cols-2 gap-12 items-center">
+    <div class="reveal">
+      <h2 class="font-serif text-4xl md:text-5xl">Gedenkportal</h2>
+      <p class="mt-5 text-lg text-tanne/75">Auf unserem Gedenkportal finden Sie Traueranzeigen und können Erinnerungen teilen, eine Kerze anzünden und Anteil nehmen. Auch aus der Ferne.</p>
+      <a href="https://denkmalseiten.de/bestattung-toepfer" target="_blank" rel="noopener" class="inline-flex items-center gap-2 mt-8 border border-gruen text-gruen hover:bg-gruen hover:text-white rounded-full px-6 py-3 transition-colors">Zum Gedenkportal
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5h5v5M19 5l-9 9M5 9v10h10"/></svg></a>
+    </div>
+    <div class="reveal flex justify-center" data-d="1">
+      <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-full bg-mint flex items-center justify-center">
+        <img src="img/logo-baum-dunkel.png" alt="Lebensbaum auf offenem Buch, Symbol von Bestattung Töpfer" class="w-3/4" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 CTA Mitte -->
+<section class="bg-gruen text-white">
+  <div class="max-w-4xl mx-auto px-5 py-16 md:py-20 text-center reveal">
+    <h2 class="font-serif text-3xl md:text-5xl">Ein Trauerfall ist eingetreten?</h2>
+    <p class="mt-4 text-lg text-white/85">Rufen Sie uns an. Wir sind jederzeit für Sie da und sagen Ihnen in Ruhe, was jetzt zu tun ist.</p>
+    <div class="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
+      <a href="tel:+4936929797380" class="bg-white text-gruen hover:bg-mint rounded-full px-8 py-4 text-lg font-semibold transition-colors">Jetzt anrufen: 036929 797380</a>
+      <a href="mailto:info@aek-toepfer.de" class="border border-white/60 hover:bg-white/10 rounded-full px-8 py-4 text-lg transition-colors">E-Mail schreiben</a>
+    </div>
+  </div>
+</section>
+
+<!-- 7 Über uns -->
+<section id="ueber-uns" class="py-20 md:py-28">
+  <div class="max-w-6xl mx-auto px-5">
+    <div class="max-w-2xl reveal">
+      <h2 class="font-serif text-4xl md:text-5xl">Dürfen wir uns kurz vorstellen?</h2>
+      <p class="mt-4 text-lg text-tanne/75">Weil jedes Leben eine Geschichte ist, ist es unser Anliegen, diese noch einmal zu erzählen.</p>
+    </div>
+    <div class="mt-14 grid md:grid-cols-2 gap-10">
+      <article class="reveal">
+        <img src="img/marcus-toepfer.jpg" alt="Marcus Töpfer, Inhaber von Bestattung Töpfer in Ruhla, Bestattungsfachkraft und Trauerredner" class="rounded-2xl w-full aspect-square object-cover object-top" loading="lazy">
+        <h3 class="font-serif text-3xl mt-6">Marcus Töpfer</h3>
+        <p class="mt-1 text-gruen font-medium">Inhaber · Bestattungsfachkraft · Trauerredner</p>
+      </article>
+      <article class="reveal" data-d="1">
+        <img src="img/mandy-hendriks.jpg" alt="Mandy Hendriks, Bestattungsberaterin bei Bestattung Töpfer in Ruhla" class="rounded-2xl w-full aspect-square object-cover object-[55%_25%]" loading="lazy">
+        <h3 class="font-serif text-3xl mt-6">Mandy Hendriks</h3>
+        <p class="mt-1 text-gruen font-medium">Bestattungsberaterin · Grün- und Grabpflege</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 8 Bewertungen -->
+<section class="bg-sand py-20 md:py-24">
+  <div class="max-w-6xl mx-auto px-5">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 reveal">
+      <h2 class="font-serif text-4xl md:text-5xl">Was Angehörige sagen</h2>
+      <div class="flex items-center gap-3"><span class="font-serif text-4xl">5,0</span><span class="text-[#d9a43a] text-xl">★★★★★</span><span class="text-tanne/70">Google, 3 Bewertungen</span></div>
+    </div>
+    <div class="mt-12 grid md:grid-cols-2 gap-6">
+      <figure class="reveal bg-nebel rounded-2xl p-8">
+        <div class="text-[#d9a43a]">★★★★★</div>
+        <blockquote class="mt-4 text-[17px] leading-relaxed">„Herr Töpfer &amp; sein Team waren anstandslos zur Stelle. Wir konnten unseren Papa würdevoll beim Abtransport verabschieden. […] Die Trauerrede […] war ehrenvoll. Keinen trockenen Lebenslauf sondern ein interessanter &amp; manchmal amüsanter Rückblick auf das Leben unseres Papas. […] Wir sind euch sehr dankbar für den tollen Abschied.“</blockquote>
+        <figcaption class="mt-5 font-medium">Katja Nattrodt <span class="text-tanne/60 font-normal">· Google</span></figcaption>
+      </figure>
+      <figure class="reveal bg-nebel rounded-2xl p-8" data-d="1">
+        <div class="text-[#d9a43a]">★★★★★</div>
+        <blockquote class="mt-4 text-[17px] leading-relaxed">„Sehr toller und einfühlsamer Bestatter. […] Preisleistung absolut top und ehrlich, hier wird auf die Begleitung der Angehörigen geachtet und nicht nur aufs Geld. […] Durch seine ruhige und angenehme Art, konnte man beruhigt Abschied nehmen.“</blockquote>
+        <figcaption class="mt-5 font-medium">Nadelzauber <span class="text-tanne/60 font-normal">· Google</span></figcaption>
+      </figure>
+    </div>
+    <a href="https://g.page/r/CbMxvxG1gzldEBM/review" target="_blank" rel="noopener" class="inline-block mt-8 text-gruen underline underline-offset-4 reveal">Zufrieden mit uns? Bewerten Sie uns auf Google</a>
+  </div>
+</section>
+
+<!-- 9 FAQ -->
+<section class="py-20 md:py-28">
+  <div class="max-w-3xl mx-auto px-5">
+    <h2 class="font-serif text-4xl md:text-5xl reveal">Häufige Fragen</h2>
+    <div class="mt-10 divide-y divide-tanne/15 border-y border-tanne/15">
+      <details class="group py-5 reveal"><summary class="flex justify-between items-center gap-4 cursor-pointer font-serif text-xl">Was muss ich im Trauerfall als Erstes tun?<span class="plus text-gruen text-2xl transition-transform">+</span></summary><p class="mt-3 text-tanne/75 text-[17px]">Rufen Sie uns an, jederzeit unter 036929 797380. Wir übernehmen die würdevolle Abholung, beraten Sie zu allen nächsten Schritten und nehmen Ihnen Behördengänge und Benachrichtigungen ab.</p></details>
+      <details class="group py-5 reveal"><summary class="flex justify-between items-center gap-4 cursor-pointer font-serif text-xl">Welche Bestattungsarten bieten Sie an?<span class="plus text-gruen text-2xl transition-transform">+</span></summary><p class="mt-3 text-tanne/75 text-[17px]">Neben Erd-, Feuer- und Seebestattungen arrangieren wir auch alternative Bestattungsarten und eine ganz individuelle Abschiednahme.</p></details>
+      <details class="group py-5 reveal"><summary class="flex justify-between items-center gap-4 cursor-pointer font-serif text-xl">Was kostet eine Bestattung?<span class="plus text-gruen text-2xl transition-transform">+</span></summary><p class="mt-3 text-tanne/75 text-[17px]">Das hängt von Ihren Wünschen ab. Wir bieten Bestattungsartikel in allen Preisklassen und bemühen uns auch um Sonderlösungen. In einem persönlichen Gespräch besprechen wir offen, was möglich ist.</p></details>
+      <details class="group py-5 reveal"><summary class="flex justify-between items-center gap-4 cursor-pointer font-serif text-xl">Kann ich meine eigene Bestattung vorab regeln?<span class="plus text-gruen text-2xl transition-transform">+</span></summary><p class="mt-3 text-tanne/75 text-[17px]">Ja. Wir beraten Sie gern zur Bestattungsvorsorge, damit Sie den Abschied in die eigenen Hände nehmen können.</p></details>
+      <details class="group py-5 reveal"><summary class="flex justify-between items-center gap-4 cursor-pointer font-serif text-xl">Übernehmen Sie auch die Grabpflege?<span class="plus text-gruen text-2xl transition-transform">+</span></summary><p class="mt-3 text-tanne/75 text-[17px]">Ja, auch als Kurzzeitpflege, etwa während Sie im Urlaub oder anderweitig verhindert sind. Sprechen Sie uns an, wir finden eine Lösung.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 10 Kontakt -->
+<section id="kontakt" class="bg-tanne text-white py-20 md:py-28">
+  <div class="max-w-6xl mx-auto px-5 grid lg:grid-cols-2 gap-12">
+    <div class="reveal">
+      <h2 class="font-serif text-4xl md:text-5xl">Wir sind für Sie da</h2>
+      <p class="mt-4 text-lg text-white/80">Kontaktieren Sie uns jederzeit telefonisch oder schreiben Sie uns eine Nachricht.</p>
+      <div class="mt-8 space-y-4 text-lg">
+        <a href="tel:+4936929797380" class="block font-serif text-3xl hover:text-[#a8d8c9]">036929 797380</a>
+        <a href="mailto:info@aek-toepfer.de" class="block hover:text-[#a8d8c9]">info@aek-toepfer.de</a>
+        <p class="text-white/80">Bestattung Töpfer<br>Untere Lindenstraße 18<br>99842 Ruhla</p>
+        <p class="text-white/80">Telefonisch jederzeit erreichbar</p>
+      </div>
+      <div class="mt-8 rounded-2xl overflow-hidden aspect-[16/10] bg-moos">
+        <iframe title="Karte: Bestattung Töpfer, Untere Lindenstraße 18, 99842 Ruhla" class="w-full h-full grayscale-[.4]" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Untere+Lindenstra%C3%9Fe+18,+99842+Ruhla&output=embed"></iframe>
+      </div>
+    </div>
+    <form class="reveal bg-nebel text-tanne rounded-2xl p-7 md:p-9 self-start" data-d="1" onsubmit="event.preventDefault();this.querySelector('[data-ok]').classList.remove('hidden')">
+      <h3 class="font-serif text-2xl">Nachricht schreiben</h3>
+      <div class="mt-6 grid gap-4">
+        <label class="grid gap-1.5"><span class="text-sm font-medium">Name *</span><input required class="rounded-lg border border-tanne/20 bg-white px-4 py-3 focus:outline-none focus:border-gruen"></label>
+        <label class="grid gap-1.5"><span class="text-sm font-medium">Telefonnummer *</span><input required type="tel" class="rounded-lg border border-tanne/20 bg-white px-4 py-3 focus:outline-none focus:border-gruen"></label>
+        <label class="grid gap-1.5"><span class="text-sm font-medium">E-Mail-Adresse</span><input type="email" class="rounded-lg border border-tanne/20 bg-white px-4 py-3 focus:outline-none focus:border-gruen"></label>
+        <label class="grid gap-1.5"><span class="text-sm font-medium">Ihre Nachricht</span><textarea rows="4" class="rounded-lg border border-tanne/20 bg-white px-4 py-3 focus:outline-none focus:border-gruen"></textarea></label>
+        <button class="mt-2 bg-gruen hover:bg-tanne text-white rounded-full px-7 py-3.5 text-lg font-medium transition-colors">Absenden</button>
+        <p data-ok class="hidden text-gruen">Danke. Wir melden uns so schnell wie möglich bei Ihnen. (Entwurf, nicht verschickt)</p>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="bg-[#11201c] text-white/60 text-sm">
+  <div class="max-w-6xl mx-auto px-5 py-8 flex flex-col md:flex-row gap-4 justify-between items-center">
+    <div class="flex items-center gap-3"><img src="img/logo-baum-hell.png" alt="" class="w-8 opacity-80"><span>© Bestattung Töpfer, Ruhla</span></div>
+    <div class="flex gap-6"><a href="https://www.bestattung-toepfer.de/impressum/" class="hover:text-white">Impressum</a><a href="https://www.bestattung-toepfer.de/datenschutz/" class="hover:text-white">Datenschutz</a></div>
+  </div>
+</footer>
+
+<script>
+// Header, Menü, Reveals
+(() => {
+  const kopf = document.getElementById('kopf');
+  const setKopf = () => { const s = scrollY > 40; kopf.classList.toggle('bg-nebel/90', s); kopf.classList.toggle('backdrop-blur', s); kopf.classList.toggle('shadow-sm', s); };
+  addEventListener('scroll', setKopf, {passive:true}); setKopf();
+  const k = document.getElementById('menueKnopf'), m = document.getElementById('menue');
+  k.addEventListener('click', () => { const o = m.classList.toggle('hidden') === false; k.setAttribute('aria-expanded', o); if (o) kopf.classList.add('bg-nebel/90'); });
+  m.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { m.classList.add('hidden'); k.setAttribute('aria-expanded', false); }));
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('da'); io.unobserve(e.target); } }), {threshold:.15, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+})();
+</script>
+
+<script>
+/* Scroll-Effekt: Kerze entzündet sich beim Scrollen (wie Dinjer) */
+(() => {
+  const sec = document.getElementById('kerze'); if (!sec) return;
+  const ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const cv = document.getElementById('kerze-canvas'), ctx = cv.getContext('2d');
+  const txt = document.getElementById('kerze-txt'), hinweis = document.getElementById('hinweis'), kopf = document.getElementById('kopf');
+  const base = sec.dataset.frames, FN = +sec.dataset.count, frames = new Array(FN);
+  let cur = 0, ziel = 0;
+  const laden = i => { const im = new Image(); im.onload = () => { frames[i] = im; if (i === 0 || i === Math.round(ziel)) zeichnen(); }; im.src = base + 'f_' + String(i + 1).padStart(3, '0') + '.webp'; };
+  laden(0); laden(FN - 1); for (let i = 1; i < FN - 1; i++) laden(i);
+  function groesse() { const d = Math.min(devicePixelRatio || 1, 2); cv.width = cv.clientWidth * d; cv.height = cv.clientHeight * d; ctx.setTransform(d, 0, 0, d, 0, 0); zeichnen(); }
+  function zeichnen() {
+    const k = Math.round(cur); let img = frames[k];
+    if (!img) for (let j = k; j >= 0; j--) if (frames[j]) { img = frames[j]; break; }
+    if (!img) return;
+    const top = kopf.offsetHeight, w = cv.clientWidth, h = cv.clientHeight - top;
+    let s, dw, dh, x, y;
+    if (w < 768) { dh = h * 0.5; s = dh / img.height; dw = img.width * s; x = Math.min(0, Math.max(w - dw, w * 0.5 - dw * 0.62)); y = top + h - dh; }
+    else { s = Math.max(w / img.width, h / img.height); dw = img.width * s; dh = img.height * s; x = Math.min(0, Math.max(w - dw, w * 0.74 - dw * 0.73)); y = top + (h - dh) / 2; }
+    ctx.fillStyle = '#06111d'; ctx.fillRect(0, 0, w, cv.clientHeight);
+    ctx.drawImage(img, x, y, dw, dh);
+    const g = ctx.createLinearGradient(0, y, 0, y + 90); g.addColorStop(0, '#06111d'); g.addColorStop(1, 'rgba(6,17,29,0)'); ctx.fillStyle = g; ctx.fillRect(0, y, w, 90);
+  }
+  function onScroll() {
+    const r = sec.getBoundingClientRect(), gesamt = sec.offsetHeight - innerHeight;
+    const p = Math.min(Math.max(-r.top / gesamt, 0), 1);
+    ziel = ruhig ? FN - 1 : p * (FN - 1);
+    hinweis.style.opacity = String(Math.max(0, 1 - p * 5));
+    const t = Math.max(0, Math.min(1, (p - 0.4) / 0.3));
+    txt.style.opacity = ruhig ? '1' : String(t);
+    txt.style.transform = ruhig ? 'none' : 'translateY(' + (1 - t) * 20 + 'px)';
+  }
+  function schleife() { const d = ziel - cur; if (Math.abs(d) > 0.01) { cur += d * 0.2; zeichnen(); } else if (cur !== ziel) { cur = ziel; zeichnen(); } requestAnimationFrame(schleife); }
+  addEventListener('scroll', onScroll, { passive: true });
+  addEventListener('resize', () => { groesse(); onScroll(); });
+  onScroll(); cur = ziel; groesse(); requestAnimationFrame(schleife);
+})();
+</script>
+</body>
+</html>
